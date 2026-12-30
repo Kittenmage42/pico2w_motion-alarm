@@ -1,0 +1,5 @@
+/Users/oswin/Documents/Github/pico2w_motion-alarm/build/pioasm-install/pioasm/pioasm
+/Users/oswin/Documents/Github/pico2w_motion-alarm/build/pioasm-install/pioasm/pioasmTargets.cmake
+/Users/oswin/Documents/Github/pico2w_motion-alarm/build/pioasm-install/pioasm/pioasmTargets-release.cmake
+/Users/oswin/Documents/Github/pico2w_motion-alarm/build/pioasm-install/pioasm/pioasmConfig.cmake
+/Users/oswin/Documents/Github/pico2w_motion-alarm/build/pioasm-install/pioasm/pioasmConfigVersion.cmake

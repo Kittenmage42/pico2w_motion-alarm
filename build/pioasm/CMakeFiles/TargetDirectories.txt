@@ -1,0 +1,7 @@
+/Users/oswin/Documents/Github/pico2w_motion-alarm/build/pioasm/CMakeFiles/pioasm.dir
+/Users/oswin/Documents/Github/pico2w_motion-alarm/build/pioasm/CMakeFiles/edit_cache.dir
+/Users/oswin/Documents/Github/pico2w_motion-alarm/build/pioasm/CMakeFiles/rebuild_cache.dir
+/Users/oswin/Documents/Github/pico2w_motion-alarm/build/pioasm/CMakeFiles/list_install_components.dir
+/Users/oswin/Documents/Github/pico2w_motion-alarm/build/pioasm/CMakeFiles/install.dir
+/Users/oswin/Documents/Github/pico2w_motion-alarm/build/pioasm/CMakeFiles/install/local.dir
+/Users/oswin/Documents/Github/pico2w_motion-alarm/build/pioasm/CMakeFiles/install/strip.dir
